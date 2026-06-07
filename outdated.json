@@ -1,0 +1,198 @@
+{
+  "@babel/cli": {
+    "current": "7.26.4",
+    "wanted": "7.29.7",
+    "latest": "7.29.7",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@babel/cli"
+  },
+  "@babel/core": {
+    "current": "7.26.0",
+    "wanted": "7.29.7",
+    "latest": "7.29.7",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@babel/core"
+  },
+  "@babel/preset-react": {
+    "current": "7.26.3",
+    "wanted": "7.29.7",
+    "latest": "7.29.7",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@babel/preset-react"
+  },
+  "@emotion/styled": {
+    "current": "11.14.0",
+    "wanted": "11.14.1",
+    "latest": "11.14.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@emotion/styled"
+  },
+  "@fontsource/roboto": {
+    "current": "5.1.0",
+    "wanted": "5.2.10",
+    "latest": "5.2.10",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fontsource/roboto"
+  },
+  "@fortawesome/fontawesome-svg-core": {
+    "current": "6.7.2",
+    "wanted": "6.7.2",
+    "latest": "7.2.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fortawesome/fontawesome-svg-core"
+  },
+  "@fortawesome/free-brands-svg-icons": {
+    "current": "6.7.2",
+    "wanted": "6.7.2",
+    "latest": "7.2.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fortawesome/free-brands-svg-icons"
+  },
+  "@fortawesome/free-regular-svg-icons": {
+    "current": "6.7.2",
+    "wanted": "6.7.2",
+    "latest": "7.2.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fortawesome/free-regular-svg-icons"
+  },
+  "@fortawesome/free-solid-svg-icons": {
+    "current": "6.7.2",
+    "wanted": "6.7.2",
+    "latest": "7.2.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fortawesome/free-solid-svg-icons"
+  },
+  "@fortawesome/react-fontawesome": {
+    "current": "0.2.2",
+    "wanted": "0.2.6",
+    "latest": "3.3.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@fortawesome/react-fontawesome"
+  },
+  "@mui/icons-material": {
+    "current": "6.2.1",
+    "wanted": "6.5.0",
+    "latest": "9.0.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@mui/icons-material"
+  },
+  "@mui/material": {
+    "current": "6.2.1",
+    "wanted": "6.5.0",
+    "latest": "9.0.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@mui/material"
+  },
+  "@mui/styled-engine-sc": {
+    "current": "6.2.1",
+    "wanted": "6.4.9",
+    "latest": "9.0.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@mui/styled-engine-sc"
+  },
+  "@mui/x-charts": {
+    "current": "7.23.2",
+    "wanted": "7.29.1",
+    "latest": "9.4.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@mui/x-charts"
+  },
+  "@parcel/transformer-sass": {
+    "current": "2.13.3",
+    "wanted": "2.16.4",
+    "latest": "2.16.4",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/@parcel/transformer-sass"
+  },
+  "axios": {
+    "current": "1.7.9",
+    "wanted": "1.17.0",
+    "latest": "1.17.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/axios"
+  },
+  "bootstrap": {
+    "current": "5.3.3",
+    "wanted": "5.3.8",
+    "latest": "5.3.8",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/bootstrap"
+  },
+  "express": {
+    "current": "4.21.2",
+    "wanted": "4.22.2",
+    "latest": "5.2.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/express"
+  },
+  "gh-pages": {
+    "current": "6.2.0",
+    "wanted": "6.3.0",
+    "latest": "6.3.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/gh-pages"
+  },
+  "netlify-cli": {
+    "current": "17.38.1",
+    "wanted": "17.38.1",
+    "latest": "26.1.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/netlify-cli"
+  },
+  "parcel": {
+    "current": "2.13.3",
+    "wanted": "2.16.4",
+    "latest": "2.16.4",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/parcel"
+  },
+  "react": {
+    "current": "18.3.1",
+    "wanted": "18.3.1",
+    "latest": "19.2.7",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/react"
+  },
+  "react-bootstrap": {
+    "current": "2.10.7",
+    "wanted": "2.10.10",
+    "latest": "2.10.10",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/react-bootstrap"
+  },
+  "react-dom": {
+    "current": "18.3.1",
+    "wanted": "18.3.1",
+    "latest": "19.2.7",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/react-dom"
+  },
+  "react-router-dom": {
+    "current": "6.28.1",
+    "wanted": "6.30.4",
+    "latest": "7.17.0",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/react-router-dom"
+  },
+  "react-scroll": {
+    "current": "1.9.0",
+    "wanted": "1.9.3",
+    "latest": "1.9.3",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/react-scroll"
+  },
+  "recharts": {
+    "current": "2.15.0",
+    "wanted": "2.15.4",
+    "latest": "3.8.1",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/recharts"
+  },
+  "styled-components": {
+    "current": "6.1.13",
+    "wanted": "6.4.2",
+    "latest": "6.4.2",
+    "dependent": "ck-fullstack",
+    "location": "/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/node_modules/styled-components"
+  }
+}

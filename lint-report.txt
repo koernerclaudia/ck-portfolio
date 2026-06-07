@@ -1,0 +1,81 @@
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/AboutMe/AboutMe.jsx
+  1:8  warning  'React' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/ambition/ambition.jsx
+  1:8  warning  'React' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/footer/footer.jsx
+  1:8   warning  'React' is defined but never used            no-unused-vars
+  5:10  warning  'FontAwesomeIcon' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/hero/hero.jsx
+   2:8   warning  'React' is defined but never used            no-unused-vars
+  10:10  warning  'FontAwesomeIcon' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/language.jsx
+  2:8  warning  'React' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/legal/legal.jsx
+  1:8  warning  'React' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/navbar/navbar.jsx
+  2:8   warning  'React' is defined but never used                    no-unused-vars
+  2:17  warning  'useContext' is defined but never used               no-unused-vars
+  3:8   warning  'Nav' is defined but never used                      no-unused-vars
+  4:18  warning  'ScrollLink' is defined but never used               no-unused-vars
+  5:10  warning  'Link' is defined but never used                     no-unused-vars
+  9:21  warning  'toggleLanguage' is assigned a value but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/notfound.jsx
+  1:8  warning  'React' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/portfolio-main/main.jsx
+   1:8   warning  'React' is defined but never used               no-unused-vars
+   2:27  warning  'Router' is defined but never used              no-unused-vars
+   2:35  warning  'Routes' is defined but never used              no-unused-vars
+   2:43  warning  'Route' is defined but never used               no-unused-vars
+   3:10  warning  'AboutMe' is defined but never used             no-unused-vars
+   4:8   warning  'ChartsOverviewDemo' is defined but never used  no-unused-vars
+   5:10  warning  'NavBar' is defined but never used              no-unused-vars
+   6:9   warning  'LanguageProvider' is defined but never used    no-unused-vars
+   8:8   warning  'NotFound' is defined but never used            no-unused-vars
+   9:10  warning  'Footer' is defined but never used              no-unused-vars
+  10:10  warning  'Hero' is defined but never used                no-unused-vars
+  11:10  warning  'Legal' is defined but never used               no-unused-vars
+  12:10  warning  'Tools' is defined but never used               no-unused-vars
+  13:8   warning  'ProjectList' is defined but never used         no-unused-vars
+  14:8   warning  'ItemDetail' is defined but never used          no-unused-vars
+  15:10  warning  'Ambition' is defined but never used            no-unused-vars
+  18:10  warning  'Nav' is defined but never used                 no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/project-list/project-list.jsx
+   1:8   warning  'React' is defined but never used                    no-unused-vars
+   8:10  warning  'Link' is defined but never used                     no-unused-vars
+  10:10  warning  'FontAwesomeIcon' is defined but never used          no-unused-vars
+  15:10  warning  'techStackNames' is assigned a value but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/project/project.jsx
+  1:8   warning  'React' is defined but never used            no-unused-vars
+  3:21  warning  'Link' is defined but never used             no-unused-vars
+  6:10  warning  'Card' is defined but never used             no-unused-vars
+  6:16  warning  'Col' is defined but never used              no-unused-vars
+  6:21  warning  'Row' is defined but never used              no-unused-vars
+  6:26  warning  'Button' is defined but never used           no-unused-vars
+  7:10  warning  'ListGroup' is defined but never used        no-unused-vars
+  9:10  warning  'FontAwesomeIcon' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/skills/skills.jsx
+  2:10  warning  'BarChart' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/components/tools/tools.jsx
+  1:8  warning  'React' is defined but never used  no-unused-vars
+  6:8  warning  'axios' is defined but never used  no-unused-vars
+
+/Users/claudia-atlantic/Documents/A-WebProjects/WEB-PROJECTS/fullstack-portfolio/ck-fullstack/src/index.jsx
+   1:8   warning  'React' is defined but never used               no-unused-vars
+   3:10  warning  'Main' is defined but never used                no-unused-vars
+  10:7   warning  'Portfolio' is assigned a value but never used  no-unused-vars
+
+✖ 50 problems (0 errors, 50 warnings)
+

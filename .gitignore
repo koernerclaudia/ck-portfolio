@@ -1,0 +1,12 @@
+.env
+.DS_Store
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.parcel-cache/
+
+# Editor / OS
+.vscode/
+.idea/
